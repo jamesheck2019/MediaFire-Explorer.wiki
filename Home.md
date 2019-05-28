@@ -10,6 +10,8 @@ Welcome to the MediaFire-Explorer wiki!
 * list shared files folders
 * list bookmarked files folders
 * manage data rooms (create, edit, delete)
+* Grab MediaFire stream link
+
 
 `## Download:`
 [https://github.com/jamesheck2019/MediaFire-Explorer/releases](https://github.com/jamesheck2019/MediaFire-Explorer/releases)
