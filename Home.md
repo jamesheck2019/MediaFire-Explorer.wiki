@@ -16,7 +16,7 @@ Welcome to the MediaFire-Explorer wiki!
 `## Download:`
 [https://github.com/jamesheck2019/MediaFire-Explorer/releases](https://github.com/jamesheck2019/MediaFire-Explorer/releases)
 
-![https://i.postimg.cc/nLNskbZg/ure-Wiz131.png](https://i.postimg.cc/nLNskbZg/ure-Wiz131.png)
+![https://i.postimg.cc/d0XZwTpf/LV6N.png](https://i.postimg.cc/d0XZwTpf/LV6N.png)
 
 ![https://i.postimg.cc/YSL0jng3/ure-Wiz132.png](https://i.postimg.cc/YSL0jng3/ure-Wiz132.png)
 
