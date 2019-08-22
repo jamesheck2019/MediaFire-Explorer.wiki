@@ -13,7 +13,7 @@ Welcome to the MediaFire-Explorer wiki!
 * Grab MediaFire stream link
 
 
-`## Download:`
+`Download:`
 [https://github.com/jamesheck2019/MediaFire-Explorer/releases](https://github.com/jamesheck2019/MediaFire-Explorer/releases)
 
 ![https://i.postimg.cc/d0XZwTpf/LV6N.png](https://i.postimg.cc/d0XZwTpf/LV6N.png)
