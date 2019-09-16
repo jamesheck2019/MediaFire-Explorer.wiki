@@ -1,6 +1,5 @@
 Welcome to the MediaFire-Explorer wiki!
 
-* software to manage your files in dracoon
 * copy files folders
 * move files folders
 * rename files folders
