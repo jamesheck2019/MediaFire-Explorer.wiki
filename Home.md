@@ -5,12 +5,14 @@
 * rename files folders
 * delete files folders
 * upload download files folders
+* upload download progress tracking
+* remote upload supported
+* portable no installation 
 * share files folders
 * list shared files folders
 * list bookmarked files folders
-* manage data rooms (create, edit, delete)
 * Grab MediaFire stream link
-
+* extract files from shared folder
 
 `Download:`
 [https://github.com/jamesheck2019/MediaFire-Explorer/releases](https://github.com/jamesheck2019/MediaFire-Explorer/releases)
