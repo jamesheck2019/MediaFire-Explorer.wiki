@@ -1,4 +1,4 @@
-Welcome to the MediaFire-Explorer wiki!
+**client to manage your files in mediafire.com**
 
 * copy files folders
 * move files folders
