@@ -17,8 +17,6 @@ Welcome to the MediaFire-Explorer wiki!
 
 ![https://i.postimg.cc/d0XZwTpf/LV6N.png](https://i.postimg.cc/d0XZwTpf/LV6N.png)
 
-![https://i.postimg.cc/YSL0jng3/ure-Wiz132.png](https://i.postimg.cc/YSL0jng3/ure-Wiz132.png)
-
 ![https://i.postimg.cc/7YPLSY0b/ure-Wiz134.png](https://i.postimg.cc/7YPLSY0b/ure-Wiz134.png)
 
 ![https://i.postimg.cc/8z2DX1JR/ure-Wiz135.png](https://i.postimg.cc/8z2DX1JR/ure-Wiz135.png)
