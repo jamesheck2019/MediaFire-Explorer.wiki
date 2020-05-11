@@ -25,7 +25,7 @@ Overall, MediaFire Desktop is a competent app for accessing and using a solid de
 `Download:`
 [https://github.com/jamesheck2019/MediaFire-Explorer/releases](https://github.com/jamesheck2019/MediaFire-Explorer/releases)
 
-![https://i.postimg.cc/d0XZwTpf/LV6N.png](https://i.postimg.cc/d0XZwTpf/LV6N.png)
+![main-sc](https://i.postimg.cc/HjGXGfYY/Media-Fire-Explorer-Qkv5b-Qes-HD.png)
 
 ![https://i.postimg.cc/7YPLSY0b/ure-Wiz134.png](https://i.postimg.cc/7YPLSY0b/ure-Wiz134.png)
 
