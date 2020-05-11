@@ -27,8 +27,6 @@ Overall, MediaFire Desktop is a competent app for accessing and using a solid de
 
 ![main-sc](https://i.postimg.cc/HjGXGfYY/Media-Fire-Explorer-Qkv5b-Qes-HD.png)
 
-![https://i.postimg.cc/7YPLSY0b/ure-Wiz134.png](https://i.postimg.cc/7YPLSY0b/ure-Wiz134.png)
-
 ![https://i.postimg.cc/8z2DX1JR/ure-Wiz135.png](https://i.postimg.cc/8z2DX1JR/ure-Wiz135.png)
 
 ![https://i.postimg.cc/CMc0TCnL/ure-Wiz136.png](https://i.postimg.cc/CMc0TCnL/ure-Wiz136.png)
