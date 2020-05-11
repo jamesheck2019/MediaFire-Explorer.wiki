@@ -21,7 +21,7 @@ Overall, MediaFire Desktop is a competent app for accessing and using a solid de
 * list bookmarked files folders
 * Grab MediaFire stream link
 * extract files from shared folder
-* you **dont** have to [upgrade to MediaFire Pro to get this features](https://i.postimg.cc/mkrMzkGh/ure-Wiz913.png)
+* you **DONT** have to [upgrade to MediaFire Pro to get this features](https://i.postimg.cc/mkrMzkGh/ure-Wiz913.png)
 
 `Download:`
 [https://github.com/jamesheck2019/MediaFire-Explorer/releases](https://github.com/jamesheck2019/MediaFire-Explorer/releases)
